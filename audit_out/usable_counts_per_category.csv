@@ -1,0 +1,5 @@
+tumor_type,files_found,excluded,classification_only,usable_for_classification,usable_for_segmentation,slices_usable_seg,patients_with_id,patients_usable_seg
+glioma,1426,0,0,1426,1426,1426,89,89
+meningioma,708,0,0,708,708,708,82,82
+pituitary,930,0,0,930,930,930,62,62
+TOTAL,3064,0,0,3064,3064,3064,233,233
