@@ -1,0 +1,4 @@
+archive/
+*.npy
+__pycache__/
+.venv/

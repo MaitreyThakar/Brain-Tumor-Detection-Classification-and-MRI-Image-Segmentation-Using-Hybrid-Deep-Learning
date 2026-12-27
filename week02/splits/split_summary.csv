@@ -1,0 +1,5 @@
+split,patients,slices,meningioma (pat/slices),glioma (pat/slices),pituitary (pat/slices),share of slices
+train,159,2036,56 / 460,61 / 951,42 / 625,66.4%
+val,40,514,14 / 115,15 / 238,11 / 161,16.8%
+test,34,514,12 / 133,13 / 237,9 / 144,16.8%
+ALL,233,3064,82 / 708,89 / 1426,62 / 930,100.0%

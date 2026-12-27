@@ -1,0 +1,40 @@
+{
+  "mean": 0.2373013268824518,
+  "std": 0.24578748941505585,
+  "n_slices": 2036,
+  "n_patients": 159,
+  "fit_on": "train split only (patient-disjoint from val and test)",
+  "per_slice_step": "clip to [p1.0, p99.0] of each slice, scale to [0,1]",
+  "per_fold": {
+    "0": {
+      "mean": 0.2373013268824518,
+      "std": 0.24578748941505585,
+      "n_slices": 2036,
+      "n_patients": 159
+    },
+    "1": {
+      "mean": 0.23801492746199077,
+      "std": 0.2455803422129557,
+      "n_slices": 2036,
+      "n_patients": 158
+    },
+    "2": {
+      "mean": 0.23873078987837018,
+      "std": 0.24648125180685126,
+      "n_slices": 2043,
+      "n_patients": 160
+    },
+    "3": {
+      "mean": 0.24029182908486088,
+      "std": 0.2472636967159445,
+      "n_slices": 2042,
+      "n_patients": 160
+    },
+    "4": {
+      "mean": 0.2396872860689233,
+      "std": 0.24649650331236195,
+      "n_slices": 2043,
+      "n_patients": 159
+    }
+  }
+}

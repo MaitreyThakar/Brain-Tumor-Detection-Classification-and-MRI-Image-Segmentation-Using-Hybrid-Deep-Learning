@@ -1,0 +1,52 @@
+{
+  "coverage": {
+    "files_total": 3064,
+    "patient_id_coverage_pct": 100.0,
+    "mask_coverage_pct_of_tumor_files": 100.0,
+    "patient_level_split_possible": true
+  },
+  "exclusion_reasons": {},
+  "warnings": {},
+  "usable_counts": {
+    "glioma": {
+      "files_found": 1426,
+      "excluded": 0,
+      "classification_only": 0,
+      "usable_for_classification": 1426,
+      "usable_for_segmentation": 1426,
+      "slices_usable_seg": 1426,
+      "patients_with_id": 89,
+      "patients_usable_seg": 89
+    },
+    "meningioma": {
+      "files_found": 708,
+      "excluded": 0,
+      "classification_only": 0,
+      "usable_for_classification": 708,
+      "usable_for_segmentation": 708,
+      "slices_usable_seg": 708,
+      "patients_with_id": 82,
+      "patients_usable_seg": 82
+    },
+    "pituitary": {
+      "files_found": 930,
+      "excluded": 0,
+      "classification_only": 0,
+      "usable_for_classification": 930,
+      "usable_for_segmentation": 930,
+      "slices_usable_seg": 930,
+      "patients_with_id": 62,
+      "patients_usable_seg": 62
+    },
+    "TOTAL": {
+      "files_found": 3064,
+      "excluded": 0,
+      "classification_only": 0,
+      "usable_for_classification": 3064,
+      "usable_for_segmentation": 3064,
+      "slices_usable_seg": 3064,
+      "patients_with_id": 233,
+      "patients_usable_seg": 233
+    }
+  }
+}
